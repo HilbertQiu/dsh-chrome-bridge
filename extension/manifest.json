@@ -1,0 +1,10 @@
+{
+  "manifest_version": 3,
+  "name": "DSH Chrome Bridge",
+  "version": "1.0.0",
+  "description": "Lets a local DeepSeek Harness instance drive this Chrome profile over 127.0.0.1.",
+  "permissions": ["tabs", "scripting", "debugger", "storage", "alarms"],
+  "host_permissions": ["<all_urls>", "http://127.0.0.1:8787/*"],
+  "background": { "service_worker": "background.js" },
+  "action": { "default_popup": "popup.html", "default_title": "DSH Chrome Bridge" }
+}

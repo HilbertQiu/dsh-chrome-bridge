@@ -1,0 +1,28 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<style>
+  body { font: 13px -apple-system, "Segoe UI", sans-serif; width: 300px; margin: 0; padding: 14px;
+         background: #10141a; color: #d6dde6; }
+  h1 { font-size: 14px; margin: 0 0 4px; color: #7fb3ff; }
+  .muted { color: #7c8794; font-size: 11px; margin-bottom: 12px; }
+  .row { display: flex; justify-content: space-between; padding: 5px 0; border-bottom: 1px solid #1d232b; }
+  .k { color: #8b96a4; }
+  .v { font-family: ui-monospace, monospace; color: #9ee493; }
+  .v.bad { color: #ff6b6b; }
+  button { width: 100%; margin-top: 12px; padding: 8px; background: #1e4fd8; color: #fff;
+           border: 0; border-radius: 6px; font-weight: 600; cursor: pointer; }
+  button:hover { background: #2b60ee; }
+</style>
+</head>
+<body>
+  <h1>DSH Chrome Bridge</h1>
+  <div class="muted">本地桥接 · 127.0.0.1:8787</div>
+  <div class="row"><span class="k">桥接服务</span><span class="v" id="bridge">检查中…</span></div>
+  <div class="row"><span class="k">已下发指令</span><span class="v" id="cmds">-</span></div>
+  <div class="row"><span class="k">扩展版本</span><span class="v" id="ver">-</span></div>
+  <button id="recheck">重新检查</button>
+  <script src="popup.js"></script>
+</body>
+</html>
